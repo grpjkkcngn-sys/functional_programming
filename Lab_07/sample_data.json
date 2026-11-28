@@ -1,0 +1,30 @@
+[
+  {
+    "title": "amber sky",
+    "artist": "solaris",
+    "genre": "rock",
+    "duration": 180,
+    "plays": 32000
+  },
+  {
+    "title": "echoes of dawn",
+    "artist": "aria pulse",
+    "genre": "rock",
+    "duration": 215,
+    "plays": 18400
+  },
+  {
+    "title": "iron horizon",
+    "artist": "steel chord",
+    "genre": "rock",
+    "duration": 240,
+    "plays": 18400
+  },
+  {
+    "title": "neon drift",
+    "artist": "synth wave",
+    "genre": "electronic",
+    "duration": 190,
+    "plays": 25000
+  }
+]
